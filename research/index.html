@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammadreza Daneshvaramoli · Research</title>
+  <link rel="canonical" href="https://moreda-a.github.io/research/">
+  <meta name="description" content="Mohammadreza Daneshvaramoli, Ph.D. student in Computer Science at UMass Amherst. Learning-augmented online algorithms and nearest-neighbor search.">
+  <link rel="stylesheet" href="academic.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Portfolio pages">
+  <div class="nav-inner">
+    <a href="../research/" aria-current="page">Research</a>
+    <a href="../quant/">Quant</a>
+    <a href="../software/">Software</a>
+  </div>
+</nav>
+
+<main class="container" id="main">
+  <header id="home">
+    <h1>Mohammadreza Daneshvaramoli</h1>
+    <p class="affil">Ph.D. student in Computer Science · University of Massachusetts Amherst</p>
+  </header>
+
+  <div class="intro">
+    <img src="portrait.webp" width="480" height="560" alt="Mohammadreza Daneshvaramoli">
+    <div class="bio">
+      <p>I study <strong>nearest-neighbor search</strong> and <strong>online algorithms</strong> in the
+        <a href="https://theory.cs.umass.edu/">Theory Group</a> at UMass Amherst.
+        My advisors are <a href="https://people.cs.umass.edu/~cmusco/">Cameron Musco</a>
+        and <a href="https://groups.cs.umass.edu/hajiesmaili/">Mohammad Hajiesmaili</a>.</p>
+      <p>In search, I want to understand when following edges in a graph can find a nearby point quickly.
+        In online algorithms, I study how much a prediction can help when we have to make a decision before seeing all the options.
+        Two examples I work on are choosing a candidate and deciding which items to pack in a knapsack.</p>
+      <p>I earned my B.Sc. and M.Sc. in Computer Engineering at <a href="https://www.sharif.edu/">Sharif University of Technology</a>
+        and worked at the Institute for Research in Fundamental Sciences in Tehran.</p>
+      <div class="profile-links">
+        <a href="mailto:mdaneshvaram@umass.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=9kes09AAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://dblp.org/pid/249/7756.html">DBLP</a>
+        <a href="https://github.com/moreda-a/">GitHub</a>
+        <a href="https://www.linkedin.com/in/moredaa/">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="section-nav" aria-label="On this page">
+    <a href="#publications">Publications</a><a href="#experience">Experience</a>
+    <a href="#awards">Awards</a><a href="#projects">Projects</a>
+  </nav>
+
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section id="publications" aria-labelledby="publications-title">
+    <span id="research" aria-hidden="true"></span>
+    <h2 id="publications-title">Publications</h2>
+
+    <div class="filters" hidden role="group" aria-label="Filter publications by topic">
+      <button type="button" class="active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="online" aria-pressed="false">Online algorithms</button>
+      <button type="button" data-filter="nns" aria-pressed="false">Nearest-neighbor search</button>
+      <button type="button" data-filter="mas" aria-pressed="false">Multi-agent systems</button>
+    </div>
+
+    <!-- Selected recent papers first. -->
+
+    <p class="pub" data-tags="nns">
+      <span class="title"><a href="https://arxiv.org/abs/2610.38133">On Worst-Case Guarantees for Graph-Based Nearest-Neighbor Search</a></span><br>
+      <span class="authors">Majid Daliri, <strong>Mohammadreza Daneshvaramoli</strong>, Purna Dutta, Edo Liberty, Cameron Musco, Christopher Musco, Torsten Suel</span>
+      <span class="venue">Conference on Neural Information Processing Systems (NeurIPS), 2026.</span>
+      <span class="summary">We show why greedy search on a graph of the data points can take linear time in the worst case, even for approximate search. Adding auxiliary vertices, called Steiner points, makes sublinear queries possible.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2610.38133">arXiv</a><a href="https://neurips.cc/virtual/2026/poster/152352">NeurIPS poster</a></span>
+    </p>
+
+    <p class="pub" data-tags="nns">
+      <span class="title"><a href="https://arxiv.org/abs/2611.32667">Balanced Voronoi Partitions, Self-Approaching Sequences, and Applications to Efficiently Navigable Graphs</a></span><br>
+      <span class="authors">Jonathan Conroy, <strong>Mohammadreza Daneshvaramoli</strong>, Cameron Musco, Christopher Musco, Jack Spalding-Jamieson</span>
+      <span class="venue">Preprint, 2026.</span>
+      <span class="summary">How evenly can two points split a dataset by proximity? In <i>d</i>-dimensional Euclidean space, we can always choose a pair so that each side gets an Ω(1/<i>d</i>) fraction of the points.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2611.32667">arXiv</a></span>
+    </p>
+
+    <p class="pub" data-tags="online">
+      <span class="title"><a href="https://arxiv.org/abs/2512.20960">Fairness in the <i>k</i>-Server Problem</a></span><br>
+      <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Mohammad Hajiesmaili, Shahin Kamali, Helia Karisani, Cameron Musco</span>
+      <span class="venue">Innovations in Theoretical Computer Science (ITCS) 2026.</span>
+      <span class="summary">A solution to the <i>k</i>-server problem can minimize total travel while sending one server much farther than the others. We study the cost of distributing that work more evenly.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2512.20960">arXiv</a><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.45">LIPIcs</a></span>
+    </p>
+
+    <p class="pub" data-tags="online">
+      <span class="title"><a href="https://arxiv.org/abs/2601.07482">The Secretary Problem with Predictions and a Chosen Order</a></span><br>
+      <span class="authors">Helia Karisani, <strong>Mohammadreza Daneshvaramoli</strong>, Hedyeh Beyhaghi, Mohammad Hajiesmaili, Cameron Musco</span>
+      <span class="venue">Innovations in Theoretical Computer Science (ITCS) 2026.</span>
+      <span class="summary">What if we could interview candidates in an order informed by predictions of their quality? We study how much this choice helps when the predictions can be wrong.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2601.07482">arXiv</a><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.86">LIPIcs</a></span>
+    </p>
+
+    <p class="pub" data-tags="online">
+      <span class="title"><a href="https://arxiv.org/abs/2406.18752">Near-Optimal Consistency-Robustness Trade-Offs for Learning-Augmented Online Knapsack Problems</a></span><br>
+      <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Helia Karisani, Adam Lechowicz, Bo Sun, Cameron Musco, Mohammad Hajiesmaili</span>
+      <span class="venue">International Conference on Machine Learning (ICML) 2025.</span>
+      <span class="summary">A prediction of the least valuable item per unit of weight in an optimal packing helps an online knapsack algorithm decide what to accept. We characterize how much to trust that prediction.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2406.18752">arXiv</a><a href="https://proceedings.mlr.press/v267/daneshvaramoli25a.html">PMLR</a><a href="https://openreview.net/forum?id=AhumZOmTDf">OpenReview</a><a href="https://icml.cc/virtual/2025/poster/46157">ICML poster</a></span>
+    </p>
+
+    <p class="pub" data-tags="mas">
+      <span class="title"><a href="https://doi.org/10.1007/978-3-030-98015-3_1">A Study on Non-overlapping Multi-agent Pathfinding</a></span><br>
+      <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Mohammad Sina Kiarostami, Saleh Khalaj Monfared, Helia Karisani, Aku Visuri, Simo Hosio, Dara Rahmati, Saeid Gorgin</span>
+      <span class="venue">Future of Information and Communication Conference (FICC) 2022.</span>
+      <span class="extra"><a href="https://doi.org/10.1007/978-3-030-98015-3_1">Springer</a></span>
+    </p>
+
+    <p class="pub" data-tags="mas">
+      <span class="title"><a href="https://arxiv.org/abs/2005.14156">Unlucky Explorer: A Complete Non-Overlapping Map Exploration</a></span><br>
+      <span class="authors">Mohammad Sina Kiarostami, Saleh Khalaj Monfared, <strong>Mohammadreza Daneshvaramoli</strong>, Negar Yousefian, Mahsa Massoud, Aku Visuri, Simo Hosio, Dara Rahmati, Saeid Gorgin</span>
+      <span class="venue">World Symposium on Software Engineering (WSSE) 2021.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/2005.14156">arXiv</a><a href="https://doi.org/10.1145/3488838.3488864">ACM</a></span>
+    </p>
+
+    <p class="pub" data-tags="mas">
+      <span class="title"><a href="https://doi.org/10.1145/3477911.3477915">On Using Monte-Carlo Tree Search to Solve Puzzles</a></span><br>
+      <span class="authors">Mohammad Sina Kiarostami, <strong>Mohammadreza Daneshvaramoli</strong>, Saleh Khalaj Monfared, Aku Visuri, Helia Karisani, Simo Hosio, Hamed Khashehchi, Ehsan Futuhi, Dara Rahmati, Saeid Gorgin</span>
+      <span class="venue">International Conference on Computer Technology Applications (ICCTA) 2021.</span>
+      <span class="extra"><a href="https://doi.org/10.1145/3477911.3477915">ACM</a></span>
+    </p>
+
+    <p class="pub" data-tags="mas">
+      <span class="title"><a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">Decentralized Communication-less Multi-Agent Task Assignment with Cooperative Monte-Carlo Tree Search</a></span><br>
+      <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Mohammad Sina Kiarostami, Saleh Khalaj Monfared, Helia Karisani, Keivan Dehghannayeri, Dara Rahmati, Saeid Gorgin</span>
+      <span class="venue">International Conference on Control, Automation and Robotics (ICCAR) 2020.</span>
+      <span class="extra"><a href="https://arxiv.org/abs/1910.12062">arXiv</a><a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">IEEE</a></span>
+    </p>
+
+    <p class="pub" data-tags="mas">
+      <span class="title"><a href="https://doi.org/10.1109/CIG.2019.8848043">Multi-Agent Non-Overlapping Pathfinding with Monte-Carlo Tree Search</a></span><br>
+      <span class="authors">Mohammad Sina Kiarostami, <strong>Mohammadreza Daneshvaramoli</strong>, Saleh Khalaj Monfared, Dara Rahmati, Saeid Gorgin</span>
+      <span class="venue">IEEE Conference on Games (CoG) 2019.</span>
+      <span class="extra"><a href="https://doi.org/10.1109/CIG.2019.8848043">IEEE</a></span>
+    </p>
+
+    <h3 class="sub">Theses</h3>
+
+    <p class="pub">
+      <span class="title">K-Strong Conflict-Free Assignment to Regions</span><br>
+      <span class="venue">M.Sc. thesis, Sharif University of Technology, 2022.</span>
+    </p>
+
+    <p class="pub">
+      <span class="title">Path-Finding of a Self-Moving Agent</span><br>
+      <span class="venue">B.Sc. thesis, Sharif University of Technology, 2020.</span>
+    </p>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="plain">
+      <li>
+        <div class="row"><span><b>Student Researcher</b>, Google Research</span><span class="when">Incoming · 2027</span></div>
+      </li>
+      <li>
+        <div class="row"><span><b>Research Engineer</b>, Institute for Research in Fundamental Sciences (IPM), Tehran</span><span class="when">2019–2022</span></div>
+        <div class="desc">Monte-Carlo tree search methods for multi-agent pathfinding, task assignment, and puzzle solving.</div>
+      </li>
+      <li>
+        <div class="row"><span><b>Web Application Developer</b>, Imperial College London</span><span class="when">Summer 2018</span></div>
+        <div class="desc">Built a tool for estimating laboratory hazard exposure.</div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== AWARDS ===================== -->
+  <section id="awards">
+    <h2>Honors &amp; Awards</h2>
+    <ul class="awards">
+      <li>2nd place, Iranian National M.Sc. Entrance Exam in Software Engineering (2019)</li>
+      <li>Gold Medal, Iran National Computer Science Olympiad, university level (2019)</li>
+      <li>MIT BattleCode: 2nd-place qualifying team, 13th overall (2019)</li>
+      <li>4th place, Sharif AI Programming Challenge (2017)</li>
+      <li>3rd place, National Data Mining Programming Contest (2017)</li>
+      <li>2nd place, National Presidential Election Prediction Competition (2017)</li>
+      <li>1st place, Makeathon Start-Up Competition, Sharif University of Technology (2017)</li>
+      <li>1st place, Sharif AI Challenge (2016)</li>
+      <li>Silver Medal, 6th International Tournament of Young Mathematicians, Germany (2014)</li>
+      <li>Gold Medal, Iran National Mathematics Olympiad (2013)</li>
+    </ul>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <h2>Other Projects</h2>
+    <ul class="plain">
+      <li><a href="https://github.com/moreda-a/support-ticket-triage-bilstm"><b>Support Ticket Triage</b></a>: BiLSTM classifier routing tickets across 23 departments (86.4% test accuracy).</li>
+      <li><a href="https://github.com/moreda-a/energy-forecasting-transformer"><b>Energy Forecasting</b></a>: Transformer encoder for the UCI Appliances Energy dataset (29.0 Wh MAE).</li>
+      <li><a href="https://github.com/moreda-a/skab-anomaly-autoencoder"><b>Sensor Anomaly Detection</b></a>: dense autoencoder on the SKAB benchmark (F1 0.69).</li>
+      <li><a href="https://github.com/moreda-a/patient-portal"><b>Patient Portal</b></a>: Flask-based retrieval-augmented pipeline for summarizing patient records (Curanostics, 2025).</li>
+      <li><a href="https://github.com/moreda-a/8086-Graphical-Project"><b>8086 Particle Aggregation Simulator</b></a>: about 1,600 lines of x86 assembly.</li>
+      <li><a href="https://github.com/moreda-a/CPU-Design-RISC"><b>RISC CPU Design</b></a>: Verilog/VHDL on an Altera FPGA.</li>
+    </ul>
+  </section>
+
+  <footer><span>Updated December 2026</span><a href="#home">Back to top ↑</a></footer>
+</main>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filters button');
+    var pubs = document.querySelectorAll('#publications .pub[data-tags]');
+    document.querySelector('.filters').hidden = false;
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        pubs.forEach(function (p) {
+          var tags = (p.getAttribute('data-tags') || '').split(/\s+/);
+          p.hidden = !(f === 'all' || tags.indexOf(f) !== -1);
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
