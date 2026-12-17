@@ -11,30 +11,22 @@
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Portfolio pages">
-  <div class="nav-inner">
-    <a href="../research/" aria-current="page">Research</a>
-    <a href="../quant/">Quant</a>
-    <a href="../software/">Software</a>
-  </div>
-</nav>
 
 <main class="container" id="main">
   <header id="home">
     <h1>Mohammadreza Daneshvaramoli</h1>
-    <p class="affil">Ph.D. student in Computer Science · University of Massachusetts Amherst</p>
   </header>
 
   <div class="intro">
     <img src="portrait.webp" width="480" height="560" alt="Mohammadreza Daneshvaramoli">
     <div class="bio">
-      <p>I study <strong>nearest-neighbor search</strong> and <strong>online algorithms</strong> in the
-        <a href="https://theory.cs.umass.edu/">Theory Group</a> at UMass Amherst.
-        My advisors are <a href="https://people.cs.umass.edu/~cmusco/">Cameron Musco</a>
-        and <a href="https://groups.cs.umass.edu/hajiesmaili/">Mohammad Hajiesmaili</a>.</p>
-      <p>In search, I want to understand when following edges in a graph can find a nearby point quickly.
-        In online algorithms, I study how much a prediction can help when we have to make a decision before seeing all the options.
-        Two examples I work on are choosing a candidate and deciding which items to pack in a knapsack.</p>
+      <p>I am a Ph.D. student in computer science at the University of Massachusetts Amherst.
+        I am part of the <a href="https://theory.cs.umass.edu/">Theory Group</a>, where I am advised by
+        <a href="https://people.cs.umass.edu/~cmusco/">Cameron Musco</a> and
+        <a href="https://groups.cs.umass.edu/hajiesmaili/">Mohammad Hajiesmaili</a>.</p>
+      <p>I study graph-based nearest-neighbor search and learning-augmented online algorithms.
+        My recent work establishes worst-case bounds for greedy graph search and near-optimal
+        consistency–robustness trade-offs for online knapsack with predictions.</p>
       <p>I earned my B.Sc. and M.Sc. in Computer Engineering at <a href="https://www.sharif.edu/">Sharif University of Technology</a>
         and worked at the Institute for Research in Fundamental Sciences in Tehran.</p>
       <div class="profile-links">
@@ -47,10 +39,6 @@
     </div>
   </div>
 
-  <nav class="section-nav" aria-label="On this page">
-    <a href="#publications">Publications</a><a href="#experience">Experience</a>
-    <a href="#awards">Awards</a><a href="#projects">Projects</a>
-  </nav>
 
   <!-- ===================== PUBLICATIONS ===================== -->
   <section id="publications" aria-labelledby="publications-title">
@@ -70,7 +58,7 @@
       <span class="title"><a href="https://arxiv.org/abs/2610.38133">On Worst-Case Guarantees for Graph-Based Nearest-Neighbor Search</a></span><br>
       <span class="authors">Majid Daliri, <strong>Mohammadreza Daneshvaramoli</strong>, Purna Dutta, Edo Liberty, Cameron Musco, Christopher Musco, Torsten Suel</span>
       <span class="venue">Conference on Neural Information Processing Systems (NeurIPS), 2026.</span>
-      <span class="summary">We show why greedy search on a graph of the data points can take linear time in the worst case, even for approximate search. Adding auxiliary vertices, called Steiner points, makes sublinear queries possible.</span>
+      <span class="summary">Greedy search on a graph of <i>n</i> input points can require Ω(<i>n</i>) distance evaluations, even for approximate nearest-neighbor search in Euclidean space. Allowing Steiner points yields sublinear query bounds.</span>
       <span class="extra"><a href="https://arxiv.org/abs/2610.38133">arXiv</a><a href="https://neurips.cc/virtual/2026/poster/152352">NeurIPS poster</a></span>
     </p>
 
@@ -78,7 +66,7 @@
       <span class="title"><a href="https://arxiv.org/abs/2611.32667">Balanced Voronoi Partitions, Self-Approaching Sequences, and Applications to Efficiently Navigable Graphs</a></span><br>
       <span class="authors">Jonathan Conroy, <strong>Mohammadreza Daneshvaramoli</strong>, Cameron Musco, Christopher Musco, Jack Spalding-Jamieson</span>
       <span class="venue">Preprint, 2026.</span>
-      <span class="summary">How evenly can two points split a dataset by proximity? In <i>d</i>-dimensional Euclidean space, we can always choose a pair so that each side gets an Ω(1/<i>d</i>) fraction of the points.</span>
+      <span class="summary">Every finite point set in <i>d</i>-dimensional Euclidean space admits a two-site Voronoi partition in which each cell contains an Ω(1/<i>d</i>) fraction of the points. This dependence on dimension is tight.</span>
       <span class="extra"><a href="https://arxiv.org/abs/2611.32667">arXiv</a></span>
     </p>
 
@@ -86,7 +74,7 @@
       <span class="title"><a href="https://arxiv.org/abs/2512.20960">Fairness in the <i>k</i>-Server Problem</a></span><br>
       <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Mohammad Hajiesmaili, Shahin Kamali, Helia Karisani, Cameron Musco</span>
       <span class="venue">Innovations in Theoretical Computer Science (ITCS) 2026.</span>
-      <span class="summary">A solution to the <i>k</i>-server problem can minimize total travel while sending one server much farther than the others. We study the cost of distributing that work more evenly.</span>
+      <span class="summary">Double Coverage distributes movement fairly on line metrics and on trees with two servers. On general trees, Double Coverage can violate fairness.</span>
       <span class="extra"><a href="https://arxiv.org/abs/2512.20960">arXiv</a><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.45">LIPIcs</a></span>
     </p>
 
@@ -94,7 +82,7 @@
       <span class="title"><a href="https://arxiv.org/abs/2601.07482">The Secretary Problem with Predictions and a Chosen Order</a></span><br>
       <span class="authors">Helia Karisani, <strong>Mohammadreza Daneshvaramoli</strong>, Hedyeh Beyhaghi, Mohammad Hajiesmaili, Cameron Musco</span>
       <span class="venue">Innovations in Theoretical Computer Science (ITCS) 2026.</span>
-      <span class="summary">What if we could interview candidates in an order informed by predictions of their quality? We study how much this choice helps when the predictions can be wrong.</span>
+      <span class="summary">With exact predictions, our algorithm achieves the offline optimum. Under arbitrary prediction error, it guarantees competitive ratios of 0.221 in random order and 0.262 in chosen order.</span>
       <span class="extra"><a href="https://arxiv.org/abs/2601.07482">arXiv</a><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.86">LIPIcs</a></span>
     </p>
 
@@ -102,7 +90,7 @@
       <span class="title"><a href="https://arxiv.org/abs/2406.18752">Near-Optimal Consistency-Robustness Trade-Offs for Learning-Augmented Online Knapsack Problems</a></span><br>
       <span class="authors"><strong>Mohammadreza Daneshvaramoli</strong>, Helia Karisani, Adam Lechowicz, Bo Sun, Cameron Musco, Mohammad Hajiesmaili</span>
       <span class="venue">International Conference on Machine Learning (ICML) 2025.</span>
-      <span class="summary">A prediction of the least valuable item per unit of weight in an optimal packing helps an online knapsack algorithm decide what to accept. We characterize how much to trust that prediction.</span>
+      <span class="summary">A single prediction about the offline optimum suffices to achieve near-optimal consistency–robustness trade-offs for online knapsack.</span>
       <span class="extra"><a href="https://arxiv.org/abs/2406.18752">arXiv</a><a href="https://proceedings.mlr.press/v267/daneshvaramoli25a.html">PMLR</a><a href="https://openreview.net/forum?id=AhumZOmTDf">OpenReview</a><a href="https://icml.cc/virtual/2025/poster/46157">ICML poster</a></span>
     </p>
 
@@ -202,7 +190,10 @@
     </ul>
   </section>
 
-  <footer><span>Updated December 2026</span><a href="#home">Back to top ↑</a></footer>
+  <footer>
+    <span>Updated December 2026</span>
+    <nav aria-label="Other portfolios"><a href="../software/">Software portfolio</a><a href="../quant/">Quant portfolio</a></nav>
+  </footer>
 </main>
 
 <script>

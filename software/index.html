@@ -3,52 +3,104 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohammadreza Daneshvaramoli · Software</title>
-  <meta name="description" content="Selected software projects by Mohammadreza Daneshvaramoli in machine learning, systems, and computer architecture.">
+  <title>Mohammadreza Daneshvaramoli · Software Engineering</title>
+  <meta name="description" content="Software portfolio of Mohammadreza Daneshvaramoli, a computer science Ph.D. student at UMass Amherst. Selected work in search algorithms, machine learning, and systems.">
   <link rel="canonical" href="https://moreda-a.github.io/software/">
-  <link rel="stylesheet" href="../research/academic.css">
+  <link rel="stylesheet" href="software.css">
+  <script src="replay.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<nav class="site-nav" aria-label="Portfolio pages">
-  <div class="nav-inner">
-    <a href="../research/">Research</a>
-    <a href="../quant/">Quant</a>
-    <a href="../software/" aria-current="page">Software</a>
-  </div>
-</nav>
-<main id="main" class="container">
-  <header>
-    <h1>Mohammadreza Daneshvaramoli</h1>
-    <p class="affil">Selected software projects · <a href="https://github.com/moreda-a/">GitHub</a></p>
+<a class="skip" href="#projects">Skip to projects</a>
+<main>
+  <header class="profile">
+    <div>
+      <p class="discipline">Software engineering</p>
+      <h1>Mohammadreza Daneshvaramoli</h1>
+      <p class="intro">I’m a computer science Ph.D. student at UMass Amherst. I build search algorithms in Java and machine learning applications in Python. My earlier systems work includes a 16-bit processor and a graphics simulator written in x86 assembly.</p>
+      <p class="contacts"><a href="mailto:mdaneshvaram@umass.edu">mdaneshvaram@umass.edu</a>
+        <a href="https://github.com/moreda-a">GitHub</a>
+        <a href="https://www.linkedin.com/in/moredaa/">LinkedIn</a></p>
+    </div>
+    <img src="portrait.webp" width="480" height="560" alt="Mohammadreza Daneshvaramoli">
   </header>
-  <section aria-labelledby="ml">
-    <h2 id="ml">Machine learning</h2>
-    <article class="pub">
-      <h3 class="title"><a href="https://github.com/moreda-a/support-ticket-triage-bilstm">Support ticket triage</a></h3>
-      <p>I built a classifier that routes German support tickets to 23 departments. It assigned the correct department to 86.4% of 1,977 held-out tickets.</p>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Selected projects</h2>
+    <article class="feature">
+      <div class="feature-copy">
+        <p class="tech">Java · Search algorithms</p>
+        <h3>Multi-agent pathfinding</h3>
+        <p>I worked on a Monte Carlo tree search planner that routes agents to individual goals on a shared grid. The Java implementation separates the search policy, simulator, and scoring rules so that each can be tested on the same benchmark.</p>
+        <p>The replay follows 35 agents on the default 16 × 16 grid. All 35 reached their goals in this run. Three trails highlight individual paths.</p>
+        <div class="links"><a href="https://github.com/moreda-a/multi-agent-pathfinding">Source &amp; run instructions</a><a href="https://doi.org/10.1109/CIG.2019.8848043">Related paper</a></div>
+      </div>
+      <figure class="benchmark">
+        <div class="board">
+          <img id="board-preview" src="pathfinding.png" width="384" height="384" alt="Recorded paths of three agents on the 16 by 16 benchmark grid, with other agents shown as dots.">
+          <canvas id="board" width="384" height="384" hidden role="img" aria-label="Positions of 35 agents with three highlighted trails."></canvas>
+        </div>
+        <figcaption>
+          <span class="legend"><i class="dot"></i> Agent <i class="ring"></i> Goal</span>
+          <div class="controls" hidden>
+            <button type="button" id="play">Replay</button>
+            <input type="range" id="step" min="0" step="1" aria-label="Replay step">
+            <output id="position" for="step"></output>
+          </div>
+        </figcaption>
+      </figure>
     </article>
-    <article class="pub">
-      <h3 class="title"><a href="https://github.com/moreda-a/patient-portal">Curanostics patient portal</a></h3>
-      <p>I built a Flask pipeline for retrieving information from patient records and generating summaries from structured clinical data.</p>
-    </article>
-    <article class="pub">
-      <h3 class="title"><a href="https://github.com/moreda-a/skab-anomaly-autoencoder">Sensor anomaly detection</a></h3>
-      <p>I used an autoencoder to flag unusual readings in multivariate sensor data. It scored 0.69 F1 on the Skoltech Anomaly Benchmark.</p>
-    </article>
+
+    <div class="projects-grid">
+      <article>
+        <p class="tech">Python · Flask · GPT-4</p>
+        <h3><a href="https://github.com/moreda-a/patient-portal">Curanostics patient portal</a></h3>
+        <p>I built a Flask application that reads structured patient records, extracts conditions and lab results from JSON, and passes selected fields to GPT-4. The web interface displays the resulting patient summaries.</p>
+      </article>
+      <article>
+        <p class="tech">Java · Distributed decision-making</p>
+        <h3><a href="https://github.com/moreda-a/mit-battlecode-2019">MIT Battlecode</a></h3>
+        <p>Our team wrote a bot that coordinates units with limited visibility and message sizes. Workers plan resource routes, and castles encode assignments in compact messages. We placed second in qualifying and 13th overall among more than 500 teams in 2019.</p>
+      </article>
+      <article>
+        <p class="tech">Python · TensorFlow · NLP</p>
+        <h3><a href="https://github.com/moreda-a/support-ticket-triage-bilstm">Support ticket routing</a></h3>
+        <p>I trained a bidirectional LSTM to assign German support tickets to 23 departments using the subject and message body. It reached 86.4% accuracy and 0.85 macro F1 on 1,977 held-out tickets.</p>
+      </article>
+      <article>
+        <p class="tech">Verilog · VHDL · Quartus II</p>
+        <h3><a href="https://github.com/moreda-a/CPU-Design-RISC">RISC processor</a></h3>
+        <p>I designed a processor with 32-bit instructions, a 16-bit datapath, and an eight-operation ALU. I connected the register file, memory, multiplier, and control logic, then verified instruction execution in waveform simulation.</p>
+      </article>
+    </div>
+
+    <h3 class="more-title">More implementations</h3>
+    <ul class="more">
+      <li><a href="https://github.com/moreda-a/8086-Graphical-Project">8086 particle simulator</a><span>Mouse-driven graphics and particle aggregation in 1,600 lines of assembly.</span></li>
+      <li><a href="https://github.com/moreda-a/energy-forecasting-transformer">Appliance energy forecasting</a><span>A Transformer reduced next-hour mean absolute error from 31.7 to 29.0 Wh on held-out weeks.</span></li>
+      <li><a href="https://github.com/moreda-a/skab-anomaly-autoencoder">Pump fault detection</a><span>An autoencoder trained on normal sensor readings achieved 0.69 F1 across 34 SKAB experiments.</span></li>
+    </ul>
   </section>
-  <section aria-labelledby="systems">
-    <h2 id="systems">Systems and hardware</h2>
-    <article class="pub">
-      <h3 class="title"><a href="https://github.com/moreda-a/8086-Graphical-Project">8086 particle aggregation simulator</a></h3>
-      <p>Particles freeze when they touch a growing cluster. I wrote the graphics, mouse controls, and particle dynamics in about 1,600 lines of 16-bit x86 assembly.</p>
-    </article>
-    <article class="pub">
-      <h3 class="title"><a href="https://github.com/moreda-a/CPU-Design-RISC">RISC processor</a></h3>
-      <p>I designed a processor with a 16-bit datapath and an eight-operation ALU in Verilog and VHDL, then checked its behavior in waveform simulation.</p>
-    </article>
+
+  <section class="background" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience</h2>
+    <dl>
+      <div><dt>Google Research <small>Incoming · 2027</small></dt><dd>Student Researcher</dd></div>
+      <div><dt>Institute for Research in Fundamental Sciences <small>2019–2022</small></dt><dd>Research Engineer. Implemented Monte Carlo tree search methods for pathfinding, task assignment, and puzzles.</dd></div>
+      <div><dt>Imperial College London <small>Summer 2018</small></dt><dd>Web Application Developer. Built a tool for estimating laboratory hazard exposure.</dd></div>
+    </dl>
   </section>
-  <footer><a href="../research/">Research</a><a href="mailto:mdaneshvaram@umass.edu">Email</a></footer>
+
+  <section class="background" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <dl>
+      <div><dt>University of Massachusetts Amherst</dt><dd>Ph.D. student in Computer Science, 2023–present</dd></div>
+      <div><dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering</dd></div>
+    </dl>
+  </section>
+  <footer>
+    <a href="mailto:mdaneshvaram@umass.edu">mdaneshvaram@umass.edu</a>
+    <nav aria-label="Other portfolios"><a href="../research/">Research homepage</a><a href="../quant/">Quant portfolio</a></nav>
+  </footer>
 </main>
 </body>
 </html>
