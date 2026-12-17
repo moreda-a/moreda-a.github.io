@@ -23,7 +23,10 @@ h1 { font-size: clamp(2.15rem, 4.2vw, 3.65rem); letter-spacing: -.055em; margin:
 .intro { max-width: 44rem; margin: .95rem 0; color: var(--muted); font-size: 1.04rem; }
 .contacts, .links, footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
 .contacts, .links { font-size: .93rem; font-weight: 600; margin: .95rem 0 0; }
+.section-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; padding: .85rem 0; border-bottom: 1px solid var(--rule); font-size: .94rem; }
 section { margin: 2.4rem 0 3rem; }
+.honors { margin: 0; padding-left: 1.2rem; }
+.honors li + li { margin-top: .6rem; }
 h2 { font-size: clamp(1.65rem, 3vw, 2rem); letter-spacing: -.04em; margin: 0 0 1.35rem; }
 h3 { font-size: 1.28rem; letter-spacing: -.025em; margin: 0 0 .6rem; }
 article p { margin: 0; }
@@ -74,6 +77,6 @@ footer { border-top: 1px solid var(--rule); display: flex; justify-content: spac
   body { background: white; }
   main { width: 100%; }
   a { color: inherit; }
-  .skip, .controls, footer nav { display: none; }
+  .skip, .controls, .section-nav, footer nav { display: none; }
   article, .background dl > div { break-inside: avoid; }
 }

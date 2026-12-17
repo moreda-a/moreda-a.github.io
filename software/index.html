@@ -24,6 +24,11 @@
     <img src="portrait.webp" width="480" height="560" alt="Mohammadreza Daneshvaramoli">
   </header>
 
+  <nav class="section-nav" aria-label="On this page">
+    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Technical skills</a>
+    <a href="#honors">Competition results</a><a href="#education">Education</a>
+  </nav>
+
   <section id="projects" aria-labelledby="projects-title">
     <h2 id="projects-title">Selected projects</h2>
     <article class="feature">
@@ -54,7 +59,7 @@
       <article>
         <p class="tech">Python · Flask · GPT-4</p>
         <h3><a href="https://github.com/moreda-a/patient-portal">Curanostics patient portal</a></h3>
-        <p>I built a Flask application that reads structured patient records, extracts conditions and lab results from JSON, and passes selected fields to GPT-4. The web interface displays the resulting patient summaries.</p>
+        <p>In a February 2025 project for Curanostics, I built a Flask application that reads structured patient records, extracts conditions and lab results from JSON, and passes selected fields to GPT-4. The web interface displays the resulting patient summaries.</p>
       </article>
       <article>
         <p class="tech">Java · Distributed decision-making</p>
@@ -71,6 +76,16 @@
         <h3><a href="https://github.com/moreda-a/CPU-Design-RISC">RISC processor</a></h3>
         <p>I designed a processor with 32-bit instructions, a 16-bit datapath, and an eight-operation ALU. I connected the register file, memory, multiplier, and control logic, then verified instruction execution in waveform simulation.</p>
       </article>
+      <article>
+        <p class="tech">Python · C++ · Algorithm benchmarking</p>
+        <h3><a href="https://github.com/moreda-a/OKP">Online knapsack experiments</a></h3>
+        <p>For our <a href="https://proceedings.mlr.press/v267/daneshvaramoli25a.html">ICML 2025 paper</a>, we compared six allocation policies on the same 2,000 synthetic instances. The repository includes the Python experiments, C++ baseline, and tests against a fractional offline optimum.</p>
+      </article>
+      <article>
+        <p class="tech">Python · Flask · pandas</p>
+        <h3><a href="https://github.com/moreda-a/civ-stats">Civilization league statistics</a></h3>
+        <p>I built a dashboard for comparing leaders across months, lobby types, and team games. The app reads league workbooks, normalizes leader names, and serves five views from Flask.</p>
+      </article>
     </div>
 
     <h3 class="more-title">More implementations</h3>
@@ -81,20 +96,38 @@
     </ul>
   </section>
 
-  <section class="background" aria-labelledby="experience-title">
+  <section id="experience" class="background" aria-labelledby="experience-title">
     <h2 id="experience-title">Experience</h2>
     <dl>
       <div><dt>Google Research <small>Incoming · 2027</small></dt><dd>Student Researcher</dd></div>
-      <div><dt>Institute for Research in Fundamental Sciences <small>2019–2022</small></dt><dd>Research Engineer. Implemented Monte Carlo tree search methods for pathfinding, task assignment, and puzzles.</dd></div>
-      <div><dt>Imperial College London <small>Summer 2018</small></dt><dd>Web Application Developer. Built a tool for estimating laboratory hazard exposure.</dd></div>
+      <div><dt>Institute for Research in Fundamental Sciences <small>2019–2022</small></dt><dd>Research Engineer. Implemented decentralized Monte Carlo tree search for multi-agent task assignment. The <a href="https://github.com/moreda-a/cooperative-task-assignment">Java solver and 22 benchmark instances</a> accompany our <a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">ICCAR 2020 paper</a>.</dd></div>
+      <div><dt>Imperial College London <small>Summer 2018</small></dt><dd>Web Application Developer Intern. Built a tool for estimating laboratory hazard exposure.</dd></div>
     </dl>
   </section>
 
-  <section class="background" aria-labelledby="education-title">
+  <section id="skills" class="background" aria-labelledby="skills-title">
+    <h2 id="skills-title">Technical skills</h2>
+    <dl>
+      <div><dt>Algorithms and simulation</dt><dd>Java, C++, graph search, Monte Carlo tree search, and benchmark design.</dd></div>
+      <div><dt>Applications and machine learning</dt><dd>Python, Flask, pandas, NumPy, scikit-learn, and TensorFlow/Keras.</dd></div>
+      <div><dt>Computer systems</dt><dd>16-bit x86 assembly, Verilog, VHDL, and waveform simulation in Quartus II.</dd></div>
+    </dl>
+  </section>
+
+  <section id="honors" class="background" aria-labelledby="honors-title">
+    <h2 id="honors-title">Competition results</h2>
+    <ul class="honors">
+      <li><strong>Sharif AI Challenge, 2016.</strong> Our team took first place with a <a href="https://github.com/moreda-a/sharif-ai-challenge-2016">Java bot</a> that simulated both teams’ moves before choosing a strategy.</li>
+      <li><strong>Iranian National Computer Science Olympiad, 2019.</strong> Gold medal in the university-level competition.</li>
+      <li><strong>Iranian National Mathematics Olympiad, 2013.</strong> Gold medal.</li>
+    </ul>
+  </section>
+
+  <section id="education" class="background" aria-labelledby="education-title">
     <h2 id="education-title">Education</h2>
     <dl>
       <div><dt>University of Massachusetts Amherst</dt><dd>Ph.D. student in Computer Science, 2023–present</dd></div>
-      <div><dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering</dd></div>
+      <div><dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering. I worked with Mohammad Ali Abam on both theses.</dd></div>
     </dl>
   </section>
   <footer>

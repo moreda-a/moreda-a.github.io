@@ -18,17 +18,19 @@ a:hover { text-decoration: underline; }
 header { text-align: center; margin: 2.5rem 0 1.8rem; }
 h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.15; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; margin: 0; overflow-wrap: anywhere; }
-.intro { display: grid; grid-template-columns: minmax(10rem, 13rem) 1fr; gap: 2.25rem; align-items: start; margin-bottom: 2.5rem; }
+.intro { display: grid; grid-template-columns: minmax(10rem, 13rem) 1fr; gap: 2.25rem; align-items: start; margin-bottom: 1.3rem; }
 .intro img { width: 100%; height: auto; border-radius: 4px; }
 .bio p { margin: 0 0 .8rem; }
 .profile-links, .filters { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; }
 .profile-links { font-size: .93rem; font-weight: 600; }
 section { margin: 0 0 2.8rem; }
 h2 { font-size: 1.9rem; margin: 0 0 1rem; }
-.current-work { margin: 0; }
-.current-work dt { font-weight: 650; margin: .85rem 0 .1rem; }
-.current-work dd { margin: 0; }
-.venue strong { font-family: system-ui, sans-serif; font-style: normal; font-size: .92em; }
+.section-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; padding: .65rem 0; margin-bottom: 1.8rem; border-block: 1px solid var(--line); }
+.section-nav a { color: var(--link); font-size: .94rem; }
+.current-work { padding-left: 1.3rem; margin: 0; }
+.current-work li + li { margin-top: .6rem; }
+.current-work li::marker { color: var(--muted); }
+.venue strong { white-space: nowrap; font-family: system-ui, sans-serif; font-style: normal; font-size: .92em; }
 h3.sub { font-size: 1.1rem; margin: 1.75rem 0 .7rem; }
 .filters { gap: .45rem; margin-bottom: .2rem; }
 .filters button { background: #fff; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: .84rem; padding: .34rem .62rem; color: var(--muted); cursor: pointer; }
@@ -62,7 +64,7 @@ footer { flex-wrap: wrap; border-top: 1px solid var(--line); padding: 1.1rem 0; 
   .when { display: block; }
 }
 @media print {
-  .skip, .filters, footer nav { display: none; }
+  .skip, .section-nav, .filters, footer nav { display: none; }
   .container { width: 100%; }
   .pub { break-inside: avoid; }
 }
