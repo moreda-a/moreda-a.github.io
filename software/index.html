@@ -16,16 +16,18 @@
     <div>
       <p class="discipline">Software engineering</p>
       <h1>Mohammadreza Daneshvaramoli</h1>
-      <p class="intro">I’m a computer science Ph.D. student at UMass Amherst. I build search algorithms in Java and machine learning applications in Python. My earlier systems work includes a 16-bit processor and a graphics simulator written in x86 assembly.</p>
+      <p class="intro">I’m a computer science Ph.D. student at UMass Amherst and an incoming Student Researcher at Google Research in 2027. At the Institute for Research in Fundamental Sciences (IPM), I wrote Java software to coordinate agents on a shared grid. For Curanostics I built a Python and Flask application that turns patient records into summaries.</p>
+      <p class="intro">My research on search and online algorithms has appeared at <strong>NeurIPS</strong>, <strong>ICML</strong>, and <strong>ITCS</strong>. I won national olympiad gold medals in computer science and mathematics. At MIT Battlecode our bot finished 13th out of more than 500 teams.</p>
       <p class="contacts"><a href="mailto:mdaneshvaram@umass.edu">mdaneshvaram@umass.edu</a>
         <a href="https://github.com/moreda-a">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=9kes09AAAAAJ">Google Scholar</a>
         <a href="https://www.linkedin.com/in/moredaa/">LinkedIn</a></p>
     </div>
     <img src="portrait.webp" width="480" height="560" alt="Mohammadreza Daneshvaramoli">
   </header>
 
   <nav class="section-nav" aria-label="On this page">
-    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Technical skills</a>
+    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#publications">Research &amp; publications</a><a href="#skills">Technical skills</a>
     <a href="#honors">Competition results</a><a href="#education">Education</a>
   </nav>
 
@@ -69,12 +71,12 @@
       <article>
         <p class="tech">Python · TensorFlow · NLP</p>
         <h3><a href="https://github.com/moreda-a/support-ticket-triage-bilstm">Support ticket routing</a></h3>
-        <p>I trained a bidirectional LSTM to assign German support tickets to 23 departments using the subject and message body. It reached 86.4% accuracy and 0.85 macro F1 on 1,977 held-out tickets.</p>
+        <p>I trained a bidirectional LSTM to assign German support tickets to 23 departments using the subject and message body. The dataset contained over 13,000 tickets. On 1,977 held-out tickets, the model reached 86.4% accuracy and 0.85 macro F1.</p>
       </article>
       <article>
         <p class="tech">Verilog · VHDL · Quartus II</p>
         <h3><a href="https://github.com/moreda-a/CPU-Design-RISC">RISC processor</a></h3>
-        <p>I designed a processor with 32-bit instructions, a 16-bit datapath, and an eight-operation ALU. I connected the register file, memory, multiplier, and control logic, then verified instruction execution in waveform simulation.</p>
+        <p>I designed a processor for an Altera FPGA with 32-bit instructions, a 16-bit datapath, and an eight-operation ALU. I connected a 32-register file, a 16 × 16 multiplier, and 256 words of memory, then verified instruction execution in waveform simulation.</p>
       </article>
       <article>
         <p class="tech">Python · C++ · Algorithm benchmarking</p>
@@ -90,7 +92,7 @@
 
     <h3 class="more-title">More implementations</h3>
     <ul class="more">
-      <li><a href="https://github.com/moreda-a/8086-Graphical-Project">8086 particle simulator</a><span>Mouse-driven graphics and particle aggregation in 1,600 lines of assembly.</span></li>
+      <li><a href="https://github.com/moreda-a/8086-Graphical-Project">8086 particle simulator</a><span>I wrote 1,600 lines of 16-bit assembly for a mouse-driven simulation. The three modes share pixel graphics, a random number generator, and integer square-root code to compute particle velocities.</span></li>
       <li><a href="https://github.com/moreda-a/energy-forecasting-transformer">Appliance energy forecasting</a><span>A Transformer reduced next-hour mean absolute error from 31.7 to 29.0 Wh on held-out weeks.</span></li>
       <li><a href="https://github.com/moreda-a/skab-anomaly-autoencoder">Pump fault detection</a><span>An autoencoder trained on normal sensor readings achieved 0.69 F1 across 34 SKAB experiments.</span></li>
     </ul>
@@ -99,18 +101,30 @@
   <section id="experience" class="background" aria-labelledby="experience-title">
     <h2 id="experience-title">Experience</h2>
     <dl>
-      <div><dt>Google Research <small>Incoming · 2027</small></dt><dd>Student Researcher</dd></div>
-      <div><dt>Institute for Research in Fundamental Sciences <small>2019–2022</small></dt><dd>Research Engineer. Implemented decentralized Monte Carlo tree search for multi-agent task assignment. The <a href="https://github.com/moreda-a/cooperative-task-assignment">Java solver and 22 benchmark instances</a> accompany our <a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">ICCAR 2020 paper</a>.</dd></div>
-      <div><dt>Imperial College London <small>Summer 2018</small></dt><dd>Web Application Developer Intern. Built a tool for estimating laboratory hazard exposure.</dd></div>
+      <div><dt>Google Research <small>Incoming · 2027</small></dt><dd>Student Researcher, Mountain View, California.</dd></div>
+      <div><dt>Curanostics <small>February 2025 · Project</small></dt><dd>Built the <a href="https://github.com/moreda-a/patient-portal">patient portal</a> for a short-term startup project. I implemented the record parser, GPT-4 integration, and Flask interface.</dd></div>
+      <div><dt>Institute for Research in Fundamental Sciences (IPM) <small>2019–2022</small></dt><dd>Research Engineer, Tehran. I implemented decentralized task assignment for agents that cannot communicate. The <a href="https://github.com/moreda-a/cooperative-task-assignment">Java solver and 22 benchmark instances</a> accompany our <a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">ICCAR 2020 paper</a>. We also studied <a href="https://doi.org/10.1007/978-3-030-98015-3_1">non-overlapping paths</a>, applied <a href="https://doi.org/10.1145/3477911.3477915">tree search to constraint puzzles</a>, and used SAT and search to <a href="https://doi.org/10.1145/3488838.3488864">visit every cell of a maze exactly once</a>.</dd></div>
+      <div><dt>Imperial College London <small>Summer 2018</small></dt><dd>Web Application Developer Intern, Department of Natural Sciences. I built a web application that used numerical methods to estimate exposure to laboratory hazards.</dd></div>
+    </dl>
+  </section>
+
+  <section id="publications" class="background" aria-labelledby="publications-title">
+    <h2 id="publications-title">Research &amp; publications</h2>
+    <dl>
+      <div><dt>Nearest-neighbor search <strong>(NeurIPS 2026)</strong></dt><dd>We showed when greedy graph search can require a linear scan and how adding auxiliary points permits sublinear queries. <a href="https://arxiv.org/abs/2610.38133">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/152352">Poster</a></dd></div>
+      <div><dt>Online knapsack <strong>(ICML 2025)</strong></dt><dd>We designed allocation algorithms that use one prediction about an optimal solution. I’m the first author. <a href="https://proceedings.mlr.press/v267/daneshvaramoli25a.html">Paper</a> · <a href="https://github.com/moreda-a/OKP">Experiments</a></dd></div>
+      <div><dt>Online algorithms <strong>(ITCS 2026)</strong></dt><dd>Two papers study different decisions under uncertainty. One uses predictions to <a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.86">choose whom to interview and in what order</a>. The other asks how to <a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.45">divide movement fairly among servers</a> serving requests.</dd></div>
+      <div><dt>Current work</dt><dd>I study comparison-based nearest-neighbor search, secretary problems with predictions, and adaptive calibration. Related work includes <a href="https://arxiv.org/abs/2611.32667">balanced Voronoi partitions</a> and <a href="https://doi.org/10.1145/3848038.3848058">caching with calibrated predictions</a>.</dd></div>
     </dl>
   </section>
 
   <section id="skills" class="background" aria-labelledby="skills-title">
     <h2 id="skills-title">Technical skills</h2>
     <dl>
-      <div><dt>Algorithms and simulation</dt><dd>Java, C++, graph search, Monte Carlo tree search, and benchmark design.</dd></div>
-      <div><dt>Applications and machine learning</dt><dd>Python, Flask, pandas, NumPy, scikit-learn, and TensorFlow/Keras.</dd></div>
-      <div><dt>Computer systems</dt><dd>16-bit x86 assembly, Verilog, VHDL, and waveform simulation in Quartus II.</dd></div>
+      <div><dt>Algorithms and simulation</dt><dd>Java, C++, graph search, Monte Carlo tree search, combinatorial optimization, and benchmark design.</dd></div>
+      <div><dt>Applications and machine learning</dt><dd>Python, Flask, SQL, HTML/CSS, pandas, NumPy, Matplotlib, scikit-learn, and TensorFlow/Keras. Also familiar with PyTorch.</dd></div>
+      <div><dt>Systems and developer tools</dt><dd>C, x86 and MIPS assembly, Verilog, VHDL, and waveform simulation in Quartus II. Git, Linux, Jupyter, and ROS 2.</dd></div>
+      <div><dt>Other languages and environments</dt><dd>Go, C#, R, MATLAB, Pascal, Delphi, Racket, and Lisp.</dd></div>
     </dl>
   </section>
 
@@ -120,14 +134,20 @@
       <li><strong>Sharif AI Challenge, 2016.</strong> Our team took first place with a <a href="https://github.com/moreda-a/sharif-ai-challenge-2016">Java bot</a> that simulated both teams’ moves before choosing a strategy.</li>
       <li><strong>Iranian National Computer Science Olympiad, 2019.</strong> Gold medal in the university-level competition.</li>
       <li><strong>Iranian National Mathematics Olympiad, 2013.</strong> Gold medal.</li>
+      <li><strong>Iranian Combinatorics Olympiad, 2024.</strong> Our team won gold in the international Open division.</li>
+      <li><strong>National M.Sc. entrance exam, 2019.</strong> Ranked 2nd among more than 16,000 software engineering candidates.</li>
+      <li><strong>MIT Battlecode, 2019.</strong> Our team placed 2nd in qualifying and 13th overall, earning $1,000. <a href="https://github.com/moreda-a/mit-battlecode-2019">Competition bot</a></li>
+      <li><strong>Election prediction and data mining, 2017.</strong> Our NLP and statistical model predicted the Iranian presidential election results with 96% accuracy and earned 2nd place. My team also placed 3rd in the National Data Mining Programming Contest.</li>
+      <li><strong>Sharif programming competitions, 2017.</strong> Our team built a social networking app and won the Makeathon Start-Up Competition. I also competed on the 4th-place team in that year’s AI Programming Challenge.</li>
+      <li><strong>International Tournament of Young Mathematicians, 2014.</strong> Silver medal in Germany.</li>
     </ul>
   </section>
 
   <section id="education" class="background" aria-labelledby="education-title">
     <h2 id="education-title">Education</h2>
     <dl>
-      <div><dt>University of Massachusetts Amherst</dt><dd>Ph.D. student in Computer Science, 2023–present</dd></div>
-      <div><dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering. I worked with Mohammad Ali Abam on both theses.</dd></div>
+      <div><dt>University of Massachusetts Amherst</dt><dd>Ph.D. student in Computer Science since 2023 (GPA 3.84/4.0), advised by Cameron Musco and Mohammad Hajiesmaili. I have reviewed for NeurIPS 2025, ITCS 2026, and SODA 2026.</dd></div>
+      <div><dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering, both advised by <a href="https://sharif.edu/~abam/">Mohammad Ali Abam</a>. My master’s focused on algorithms and computation (GPA 4.0/4.0), with a thesis on conflict-free assignment to regions. My bachelor’s thesis studied pathfinding for a mobile agent.</dd></div>
     </dl>
   </section>
   <footer>

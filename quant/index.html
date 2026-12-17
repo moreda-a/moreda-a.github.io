@@ -6,7 +6,7 @@
   <title>Mohammadreza Daneshvaramoli · Quantitative Research</title>
   <meta name="description" content="Mohammadreza Daneshvaramoli, UMass Amherst Ph.D. student. Quantitative work in sequential decisions, optimization under uncertainty, time-series forecasting, and calibration.">
   <link rel="canonical" href="https://moreda-a.github.io/quant/">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=17f18a692c">
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
@@ -20,9 +20,9 @@
       </div>
     </div>
     <nav class="menu" aria-label="On this page">
-      <a href="#projects">Empirical work</a>
-      <a href="#research">Selected papers</a>
       <a href="#achievements">Competition results</a>
+      <a href="#projects">Empirical work</a>
+      <a href="#research">Research &amp; papers</a>
       <a href="#industry">Experience &amp; education</a>
       <a href="#skills">Methods &amp; tools</a>
       <a href="#contacts">Contact</a>
@@ -33,8 +33,34 @@
   <main>
     <section id="about" class="about">
       <h2>Quantitative research</h2>
-      <p>I study how to make sequential decisions with imperfect forecasts. My research at UMass Amherst combines probability, optimization, and online algorithms. In my empirical work, I compare allocation policies against an offline optimum and evaluate time-series forecasts on held-out weeks.</p>
+      <p>I’m a computer science Ph.D. student at UMass Amherst and an incoming Student Researcher at Google Research in 2027. I study when to act and how much to allocate when forecasts are uncertain. For our online knapsack paper, we tested six policies on 2,000 synthetic instances and on inputs derived from Bitcoin prices and Google cluster traces. I’m interested in applying these ideas to trading algorithms and large-scale optimization.</p>
+      <p>My work has appeared at <strong>ICML</strong>, <strong>ITCS</strong>, and <strong>NeurIPS</strong>. I won national olympiad gold medals in mathematics and computer science and ranked 2nd among more than 16,000 candidates in Iran’s software engineering master’s entrance exam.</p>
       <a href="mailto:mdaneshvaram@umass.edu">mdaneshvaram@umass.edu</a>
+    </section>
+
+    <section id="achievements">
+      <h2>Competition results</h2>
+      <div class="results-grid">
+        <div>
+          <h3>Mathematics and algorithms</h3>
+          <ul>
+            <li><strong>Gold, Iranian Combinatorics Olympiad (2024).</strong> My team won gold in the international Open division.</li>
+            <li><strong>Two national olympiad gold medals.</strong> Iranian National Mathematics Olympiad (2013) and Iranian National Computer Science Olympiad for university students (2019).</li>
+            <li><strong>2nd of more than 16,000</strong> in Iran’s nationwide M.Sc. entrance exam in software engineering (2019).</li>
+            <li><strong>Silver, International Tournament of Young Mathematicians</strong> in Germany (2014).</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Prediction and programming</h3>
+          <ul>
+            <li><strong>2nd, National Presidential Election Prediction Competition (2017).</strong> Our team combined natural language processing and statistical modeling to predict Iran’s election results with 96% accuracy. We received a prize equivalent to $2,000.</li>
+            <li><strong>3rd, National Data Mining Programming Contest (2017).</strong> Our team earned a prize equivalent to $700.</li>
+            <li><strong>MIT Battlecode (2019).</strong> Our team placed 2nd in qualifying and 13th overall among more than 500 teams, winning $1,000. Our <a href="https://github.com/moreda-a/mit-battlecode-2019">Java bot</a> allocated resources and coordinated units with limited information.</li>
+            <li><strong>Sharif AI Challenge.</strong> My team won in 2016 with a <a href="https://github.com/moreda-a/sharif-ai-challenge-2016">bot that simulated the opposing team’s moves</a>. I also competed on the 4th-place team in 2017.</li>
+            <li><strong>1st, Sharif Makeathon Start-Up Competition (2017).</strong> Our team built and presented a social networking app, winning a prize equivalent to $2,000.</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section id="projects">
@@ -74,45 +100,52 @@
         <p>I trained an autoencoder on normal pump readings and used reconstruction error to flag faults. Across 34 SKAB experiments, it achieved 0.75 precision and 0.64 recall. The error often stayed elevated after a fault ended, increasing false alarms.</p>
         <a href="https://github.com/moreda-a/skab-anomaly-autoencoder">Evaluation and code</a>
       </article>
+      <article class="project">
+        <h3>Text classification and data analysis</h3>
+        <p>I trained a bidirectional LSTM to route German support tickets to 23 departments. On 1,977 held-out tickets, it achieved 86.4% accuracy and 0.85 macro F1. In a separate project I built a Flask dashboard that normalizes names across league workbooks and compares game outcomes by leader, lobby type, and month.</p>
+        <p class="links"><a href="https://github.com/moreda-a/support-ticket-triage-bilstm">Ticket classifier</a><a href="https://github.com/moreda-a/civ-stats">League statistics dashboard</a></p>
+      </article>
     </section>
 
     <section id="research">
-      <h2>Selected papers</h2>
+      <h2>Research &amp; papers</h2>
+      <p>My current projects cover sequential selection with predictions, adaptive calibration of probability forecasts, and nearest-neighbor search using distance comparisons.</p>
       <dl class="papers">
-        <dt><strong>NeurIPS 2026</strong> · <a href="https://arxiv.org/abs/2610.38133">On Worst-Case Guarantees for Graph-Based Nearest-Neighbor Search</a></dt>
+        <dt><a href="https://proceedings.mlr.press/v267/daneshvaramoli25a.html">Near-Optimal Consistency-Robustness Trade-Offs for Learning-Augmented Online Knapsack Problems</a> <strong>(ICML 2025)</strong></dt>
+        <dd>In this first-author paper we showed that a single prediction suffices to improve allocation when it is accurate while retaining a guarantee for arbitrary error. <a href="https://github.com/moreda-a/OKP">Experimental code</a></dd>
+        <dt><a href="https://arxiv.org/abs/2610.38133">On Worst-Case Guarantees for Graph-Based Nearest-Neighbor Search</a> <strong>(NeurIPS 2026)</strong></dt>
         <dd>We give a worst-case lower bound for greedy graph search and construct graphs with auxiliary points that support sublinear queries.</dd>
-        <dt><strong>ITCS 2026</strong> · <a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.86">The Secretary Problem with Predictions and a Chosen Order</a></dt>
+        <dt><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.86">The Secretary Problem with Predictions and a Chosen Order</a> <strong>(ITCS 2026)</strong></dt>
         <dd>We study online selection when predicted values can inform the order of evaluation. The chosen-order algorithm achieves the offline optimum with exact predictions and retains a 0.262 competitive ratio under arbitrary error.</dd>
-        <dt><strong>ITCS 2026</strong> · <a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.45">Fairness in the <i>k</i>-Server Problem</a></dt>
+        <dt><a href="https://doi.org/10.4230/LIPIcs.ITCS.2026.45">Fairness in the <i>k</i>-Server Problem</a> <strong>(ITCS 2026)</strong></dt>
         <dd>We analyze the cost of balancing movement across servers while minimizing total distance traveled.</dd>
+        <dt><a href="https://doi.org/10.1145/3848038.3848058">Caching with Calibrated Predictions</a> <strong>(ACM SIGMETRICS Performance Evaluation Review, 2026)</strong></dt>
+        <dd>We study how errors in predicted reuse probabilities affect the number of cache misses.</dd>
+        <dt><a href="https://arxiv.org/abs/2611.32667">Balanced Voronoi Partitions, Self-Approaching Sequences, and Applications to Efficiently Navigable Graphs</a> (preprint, 2026)</dt>
+        <dd>We bound how evenly two sites can partition a finite point set and apply the result to nearest-neighbor search.</dd>
       </dl>
-    </section>
-
-    <section id="achievements">
-      <h2>Competition results</h2>
-      <ul>
-        <li><strong>Gold medals</strong> in the Iranian National Mathematics Olympiad (2013) and the university-level Computer Science Olympiad (2019).</li>
-        <li><strong>2nd among more than 16,000 candidates</strong> in Iran’s national M.Sc. entrance exam in software engineering (2019).</li>
-        <li><strong>MIT Battlecode 2019.</strong> Our team placed second in qualifying and 13th overall among more than 500 teams. <a href="https://github.com/moreda-a/mit-battlecode-2019">Competition bot</a></li>
-        <li><strong>2nd place</strong> in the National Presidential Election Prediction Competition (2017), using natural language processing and statistical modeling.</li>
-        <li><strong>1st place</strong> in the Sharif AI Challenge (2016). <a href="https://github.com/moreda-a/sharif-ai-challenge-2016">Team implementation</a></li>
-      </ul>
     </section>
 
     <section id="industry">
       <h2>Experience &amp; education</h2>
       <dl>
-        <dt>Google Research <span>Incoming · 2027</span></dt><dd>Student Researcher</dd>
-        <dt>University of Massachusetts Amherst <span>2023–present</span></dt><dd>Ph.D. student in Computer Science, advised by Cameron Musco and Mohammad Hajiesmaili.</dd>
-        <dt>Institute for Research in Fundamental Sciences <span>2019–2022</span></dt><dd>Research Engineer. Developed Monte Carlo tree search methods for multi-agent planning and task assignment.</dd>
-        <dt>Imperial College London <span>Summer 2018</span></dt><dd>Web Application Developer. Built a tool for estimating laboratory hazard exposure.</dd>
-        <dt>Sharif University of Technology</dt><dd>B.Sc. and M.Sc. in Computer Engineering. I worked with Mohammad Ali Abam on both theses.</dd>
+        <dt>Google Research <span>Incoming · 2027</span></dt><dd>Student Researcher, Mountain View, California.</dd>
+        <dt>University of Massachusetts Amherst <span>2023–present</span></dt><dd>Ph.D. student in Computer Science (GPA 3.84/4.0), advised by Cameron Musco and Mohammad Hajiesmaili. I have reviewed for NeurIPS 2025, ITCS 2026, and SODA 2026.</dd>
+        <dt>Curanostics <span>February 2025 · Project</span></dt><dd>Built a <a href="https://github.com/moreda-a/patient-portal">Flask application</a> that extracts clinical fields from patient records and generates summaries with GPT-4.</dd>
+        <dt>Institute for Research in Fundamental Sciences (IPM) <span>2019–2022</span></dt><dd>Research Engineer, Tehran. I developed Monte Carlo tree search methods for decentralized <a href="https://doi.org/10.1109/ICCAR49639.2020.9108073">task allocation</a> and <a href="https://doi.org/10.1109/CIG.2019.8848043">multi-agent pathfinding</a>. Our <a href="https://github.com/moreda-a/cooperative-task-assignment">Java task-assignment solver</a> includes 22 benchmark instances. We also studied <a href="https://doi.org/10.1007/978-3-030-98015-3_1">non-overlapping paths</a>, <a href="https://doi.org/10.1145/3477911.3477915">constraint puzzles</a>, and <a href="https://doi.org/10.1145/3488838.3488864">maze exploration with tree search and SAT</a>.</dd>
+        <dt>Imperial College London <span>Summer 2018</span></dt><dd>Web Application Developer Intern, Department of Natural Sciences. I built a numerical tool for estimating exposure to laboratory hazards.</dd>
+        <dt>Sharif University of Technology</dt><dd>M.Sc. and B.Sc. in Computer Engineering, both advised by <a href="https://sharif.edu/~abam/">Mohammad Ali Abam</a>. I earned a 4.0/4.0 in the algorithms and computation master’s program, studying randomized algorithms, approximation algorithms, computational geometry, and massive data algorithms. My theses were on conflict-free assignment to regions (M.Sc.) and pathfinding for a mobile agent (B.Sc.).</dd>
       </dl>
     </section>
 
     <section id="skills">
       <h2>Methods &amp; tools</h2>
-      <p>Competitive analysis, Monte Carlo tree search, time-series modeling, and empirical model evaluation. I use Python with NumPy, pandas, scikit-learn, and TensorFlow for experiments, and Java and C++ for algorithm implementations.</p>
+      <dl>
+        <dt>Probability and optimization</dt><dd>Decision-making under uncertainty, competitive analysis, randomized algorithms, mathematical optimization, Monte Carlo tree search, and graph algorithms.</dd>
+        <dt>Statistical modeling</dt><dd>Forecasting, calibration, time-series analysis, anomaly detection, and NLP. I evaluate models on held-out data and compare them with simple baselines.</dd>
+        <dt>Languages and tools</dt><dd>Python, C++, Java, R, SQL, and MATLAB. For experiments I use NumPy, pandas, scikit-learn, TensorFlow/Keras, Matplotlib, Git, and Jupyter.</dd>
+        <dt>Systems programming</dt><dd>I also built an <a href="https://github.com/moreda-a/8086-Graphical-Project">interactive particle simulator in 1,600 lines of 8086 assembly</a> and a <a href="https://github.com/moreda-a/CPU-Design-RISC">16-bit RISC processor in Verilog and VHDL</a>.</dd>
+      </dl>
     </section>
 
     <footer id="contacts">
