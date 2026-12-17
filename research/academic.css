@@ -25,6 +25,10 @@ h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; margin: 0; over
 .profile-links { font-size: .93rem; font-weight: 600; }
 section { margin: 0 0 2.8rem; }
 h2 { font-size: 1.9rem; margin: 0 0 1rem; }
+.current-work { margin: 0; }
+.current-work dt { font-weight: 650; margin: .85rem 0 .1rem; }
+.current-work dd { margin: 0; }
+.venue strong { font-family: system-ui, sans-serif; font-style: normal; font-size: .92em; }
 h3.sub { font-size: 1.1rem; margin: 1.75rem 0 .7rem; }
 .filters { gap: .45rem; margin-bottom: .2rem; }
 .filters button { background: #fff; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: .84rem; padding: .34rem .62rem; color: var(--muted); cursor: pointer; }
