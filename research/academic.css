@@ -8,7 +8,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 1rem; }
-body { margin: 0; background: #fff; color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+body { margin: 0; background: #fafcfe; color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
 a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
@@ -63,6 +63,7 @@ footer { flex-wrap: wrap; border-top: 1px solid var(--line); padding: 1.1rem 0; 
   .when { display: block; }
 }
 @media print {
+  body { background: #fff; }
   .skip, nav.intro-links, .filters, footer nav { display: none; }
   .container { width: 100%; }
   .pub { break-inside: avoid; }
